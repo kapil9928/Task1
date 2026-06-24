@@ -1,0 +1,35 @@
+<DOCTYPE html>
+<html>
+<head>
+   <title>My profile</title>
+<head>
+<body>
+  
+
+  <h1>My Personal Profile</h1>
+
+  <h2>Kapil yadav</h2>
+ 
+  <p>
+     My name is Kapil Yadav. I am a student and I am intersested in web development and technology.
+     </p>
+     
+     <p>
+        I am pursuing BCA.My career goal is to become a skilled software developer and build useful 
+   application.
+        </p>
+
+       <img src="https://via.placeholder.com/150" alt="Profile image">
+       
+       <br><br>
+
+      <a href="https://www.google</a>
+      
+      <h3>My Skills</h3> 
+      </ul>
+      
+      <h3>My Goals</h3>
+      </ol>
+
+</body>
+</html>
